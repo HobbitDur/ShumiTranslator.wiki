@@ -1,0 +1,325 @@
+---
+title: FF8 Char
+---
+
+[TOC]
+
+# Font files
+
+FF8 character are part of a font file. A font file define what are the characters that the game understand, and which
+hexa correspond.
+
+There is several different font files for FF8, depending on the language. Mainly known there is:
+
+* 2 japaneses that can be found on [Deling font](https://github.com/myst6re/deling/tree/master/fonts)
+* 1 for the west that can be found with the previous link or
+  with [FF8GameData font](https://github.com/HobbitDur/FF8GameData/blob/master/Resources/sysfnt.txt)
+
+The [FF8GameData repository](https://github.com/HobbitDur/FF8GameData/) contains lots of data from the game and should
+be up to date with all new knowledge.
+
+# Char
+
+There is 4 types of char
+
+## TextChar
+
+Correspondant to a letter, number or special character in the alphabet
+
+| Hex value | Char | Size |
+|-----------|------|------|
+| 0x03      | \n   | 1    |
+| 0x21      | 0    | 1    |
+| 0x22      | 1    | 1    |
+| 0x23      | 2    | 1    |
+| 0x24      | 3    | 1    |
+| 0x25      | 4    | 1    |
+| 0x26      | 5    | 1    |
+| 0x27      | 6    | 1    |
+| 0x28      | 7    | 1    |
+| 0x29      | 8    | 1    |
+| 0x2a      | 9    | 1    |
+| 0x2b      | %    | 1    |
+| 0x2c      | /    | 1    |
+| 0x2d      | :    | 1    |
+| 0x2e      | !    | 1    |
+| 0x2f      | ?    | 1    |
+| 0x30      | …    | 1    |
+| 0x31      | +    | 1    |
+| 0x32      | -    | 1    |
+| 0x33      | =    | 1    |
+| 0x34      | *    | 1    |
+| 0x35      | &    | 1    |
+| 0x36      | 「    | 1    |
+| 0x37      | 」    | 1    |
+| 0x38      | (    | 1    |
+| 0x39      | )    | 1    |
+| 0x3a      | ·    | 1    |
+| 0x3b      | .    | 1    |
+| 0x3c      | ,    | 1    |
+| 0x3d      | ~    | 1    |
+| 0x3e      | ”    | 1    |
+| 0x3f      | “    | 1    |
+| 0x40      | ‘    | 1    |
+| 0x41      | #    | 1    |
+| 0x42      | $    | 1    |
+| 0x43      | '    | 1    |
+| 0x44      | _    | 1    |
+| 0x45      | A    | 1    |
+| 0x46      | B    | 1    |
+| 0x47      | C    | 1    |
+| 0x48      | D    | 1    |
+| 0x49      | E    | 1    |
+| 0x4a      | F    | 1    |
+| 0x4b      | G    | 1    |
+| 0x4c      | H    | 1    |
+| 0x4d      | I    | 1    |
+| 0x4e      | J    | 1    |
+| 0x4f      | K    | 1    |
+| 0x50      | L    | 1    |
+| 0x51      | M    | 1    |
+| 0x52      | N    | 1    |
+| 0x53      | O    | 1    |
+| 0x54      | P    | 1    |
+| 0x55      | Q    | 1    |
+| 0x56      | R    | 1    |
+| 0x57      | S    | 1    |
+| 0x58      | T    | 1    |
+| 0x59      | U    | 1    |
+| 0x5a      | V    | 1    |
+| 0x5b      | W    | 1    |
+| 0x5c      | X    | 1    |
+| 0x5d      | Y    | 1    |
+| 0x5e      | Z    | 1    |
+| 0x5f      | a    | 1    |
+| 0x60      | b    | 1    |
+| 0x61      | c    | 1    |
+| 0x62      | d    | 1    |
+| 0x63      | e    | 1    |
+| 0x64      | f    | 1    |
+| 0x65      | g    | 1    |
+| 0x66      | h    | 1    |
+| 0x67      | i    | 1    |
+| 0x68      | j    | 1    |
+| 0x69      | k    | 1    |
+| 0x6a      | l    | 1    |
+| 0x6b      | m    | 1    |
+| 0x6c      | n    | 1    |
+| 0x6d      | o    | 1    |
+| 0x6e      | p    | 1    |
+| 0x6f      | q    | 1    |
+| 0x70      | r    | 1    |
+| 0x71      | s    | 1    |
+| 0x72      | t    | 1    |
+| 0x73      | u    | 1    |
+| 0x74      | v    | 1    |
+| 0x75      | w    | 1    |
+| 0x76      | x    | 1    |
+| 0x77      | y    | 1    |
+| 0x78      | z    | 1    |
+| 0x79      | À    | 1    |
+| 0x7a      | Á    | 1    |
+| 0x7b      | Â    | 1    |
+| 0x7c      | Ä    | 1    |
+| 0x7d      | Ç    | 1    |
+| 0x7e      | È    | 1    |
+| 0x7f      | É    | 1    |
+| 0x80      | Ê    | 1    |
+| 0x81      | Ë    | 1    |
+| 0x82      | Ì    | 1    |
+| 0x83      | Í    | 1    |
+| 0x84      | Î    | 1    |
+| 0x85      | Ï    | 1    |
+| 0x86      | Ñ    | 1    |
+| 0x87      | Ò    | 1    |
+| 0x88      | Ó    | 1    |
+| 0x89      | Ô    | 1    |
+| 0x8a      | Ö    | 1    |
+| 0x8b      | Ù    | 1    |
+| 0x8c      | Ú    | 1    |
+| 0x8d      | Û    | 1    |
+| 0x8e      | Ü    | 1    |
+| 0x8f      | Œ    | 1    |
+| 0x90      | ß    | 1    |
+| 0x91      | à    | 1    |
+| 0x92      | á    | 1    |
+| 0x93      | â    | 1    |
+| 0x94      | ä    | 1    |
+| 0x95      | ç    | 1    |
+| 0x96      | è    | 1    |
+| 0x97      | é    | 1    |
+| 0x98      | ê    | 1    |
+| 0x99      | ë    | 1    |
+| 0x9a      | ì    | 1    |
+| 0x9b      | í    | 1    |
+| 0x9c      | î    | 1    |
+| 0x9d      | ï    | 1    |
+| 0x9e      | ñ    | 1    |
+| 0x9f      | ò    | 1    |
+| 0xa0      | ó    | 1    |
+| 0xa1      | ô    | 1    |
+| 0xa2      | ö    | 1    |
+| 0xa3      | ù    | 1    |
+| 0xa4      | ú    | 1    |
+| 0xa5      | û    | 1    |
+| 0xa6      | ü    | 1    |
+| 0xa7      | œ    | 1    |
+| 0xa9      | \[   | 1    |
+| 0xaa      | \]   | 1    |
+| 0xab      | ■    | 1    |
+| 0xac      | ○    | 1    |
+| 0xad      | ♦    | 1    |
+| 0xae      | 【    | 1    |
+| 0xaf      | 】    | 1    |
+| 0xb0      | □    | 1    |
+| 0xb2      | 『    | 1    |
+| 0xb3      | 』    | 1    |
+| 0xb5      | ;    | 1    |
+| 0xb7      | ¯    | 1    |
+| 0xb8      | ×    | 1    |
+| 0xbb      | ↓    | 1    |
+| 0xbc      | °    | 1    |
+| 0xbd      | ¡    | 1    |
+| 0xbe      | ¿    | 1    |
+| 0xbf      | ─    | 1    |
+| 0xc0      | «    | 1    |
+| 0xc1      | »    | 1    |
+| 0xc2      | ±    | 1    |
+| 0xc3      | ♫    | 1    |
+| 0xc5      | ↑    | 1    |
+| 0xc9      | ™    | 1    |
+| 0xca      | <    | 1    |
+| 0xcb      | \>   | 1    |
+| 0xe2      | ®    | 1    |
+
+## CompressedTextChar:
+
+To limit the space, some "char" are actually 2 chars. It means that for one hexa value, the corresponding char is 2
+chars. To differentiate those one from the previous one, {} are put around
+
+| Hex value | Char | Size |
+|-----------|------|------|
+| 0xe8      | {in} | 2    |
+| 0xe9      | {e } | 2    |
+| 0xea      | {ne} | 2    |
+| 0xeb      | {to} | 2    |
+| 0xec      | {re} | 2    |
+| 0xed      | {HP} | 2    |
+| 0xee      | {l } | 2    |
+| 0xef      | {ll} | 2    |
+| 0xf0      | {GF} | 2    |
+| 0xf1      | {nt} | 2    |
+| 0xf2      | {il} | 2    |
+| 0xf3      | {o } | 2    |
+| 0xf4      | {ef} | 2    |
+| 0xf5      | {on} | 2    |
+| 0xf6      | { w} | 2    |
+| 0xf7      | { r} | 2    |
+| 0xf8      | {wi} | 2    |
+| 0xf9      | {fi} | 2    |
+| 0xfa      | {EC} | 2    |
+| 0xfb      | {s } | 2    |
+| 0xfc      | {ar} | 2    |
+| 0xfd      | {FE} | 2    |
+| 0xfe      | { S} | 2    |
+| 0xff      | {ag} | 2    |
+
+## SpecialCommand:
+
+Correspond to 2 hex values that are replaced by a long string. For example, 0x0c60 correspond to "Quezacotl". We also
+surround the string in {}.
+The list can be found
+in [FF8GameData sysfnt info](https://github.com/HobbitDur/FF8GameData/blob/master/Resources/sysfnt_data.json)
+In this sub category, there is several sub section (with some not yet discovered)
+
+### Location
+
+Hex value: 0x0e
+List of possible values:
+
+| Hex value | Char       | Size |
+|-----------|------------|------|
+| 0e20      | {Galbadia} | 2    |
+| 0e21      | {Esthar}   | 2    |
+| 0e22      | {Balamb}   | 2    |
+| 0e23      | {Dollet}   | 2    |
+| 0e24      | {Timber}   | 2    |
+| 0e25      | {Trabia}   | 2    |
+| 0e26      | {Centra}   | 2    |
+| 0e27      | {Horizon}  | 2    |
+
+### Icons
+
+Hex value: 0x0e
+List of possible values:
+
+| Hex value | Char               | Size |
+|-----------|--------------------|------|
+| 0x0520    | {L2}               | 2    |
+| 0x0521    | {R2}               | 2    |
+| 0x0522    | {L1}               | 2    |
+| 0x0523    | {R1}               | 2    |
+| 0x0524    | {Circle}           | 2    |
+| 0x0525    | {Triangle}         | 2    |
+| 0x0526    | {X}                | 2    |
+| 0x0527    | {Square}           | 2    |
+| 0x0528    | {0x0528:Unknown}   | 2    |
+| 0x0529    | {0x0529:Unknown}   | 2    |
+| 0x052a    | {0x052a:Unknown}   | 2    |
+| 0x052b    | {0x052b:Unknown}   | 2    |
+| 0x052c    | {CrossTop}         | 2    |
+| 0x052d    | {CrossRight}       | 2    |
+| 0x052e    | {CrossDown}        | 2    |
+| 0x052f    | {CrossLeft}        | 2    |
+| 0x0530    | {0x0530:Unknown}   | 2    |
+| 0x0531    | {0x0531:Unknown}   | 2    |
+| 0x0532    | {0x0532:Unknown}   | 2    |
+| 0x0533    | {0x0533:Unknown}   | 2    |
+| 0x0534    | {0x0534:Unknown}   | 2    |
+| 0x0535    | {0x0535:Unknown}   | 2    |
+| 0x0536    | {0x0536:Unknown}   | 2    |
+| 0x0537    | {0x0537:Unknown}   | 2    |
+| 0x0538    | {Select}           | 2    |
+| 0x0539    | {0x0539:Unknown}   | 2    |
+| 0x053a    | {0x053a:Unknown}   | 2    |
+| 0x053b    | {START}            | 2    |
+| 0x053c    | {0x053c:Unknown}   | 2    |
+| 0x053d    | {0x053d:Unknown}   | 2    |
+| 0x053e    | {0x053e:Unknown}   | 2    |
+| 0x053f    | {0x053f:Unknown}   | 2    |
+| 0x0540    | {MagicJunctioned}  | 2    |
+| 0x0541    | {LimitBreakArrow}  | 2    |
+| 0x0542    | {JunctionAbility}  | 2    |
+| 0x0543    | {CommandAbility}   | 2    |
+| 0x0544    | {0x0545:Unknown}   | 2    |
+| 0x0545    | {CharacterAbility} | 2    |
+| 0x0546    | {PartyAbility}     | 2    |
+| 0x0547    | {GFAbility}        | 2    |
+| 0x0548    | {MenuAbility}      | 2    |
+| 0x0549    | {Fire}             | 2    |
+| 0x054a    | {Ice}              | 2    |
+| 0x054b    | {Thunder}          | 2    |
+| 0x054c    | {Earth}            | 2    |
+| 0x054d    | {PoisonType}       | 2    |
+| 0x054e    | {Wind}             | 2    |
+| 0x054f    | {Water}            | 2    |
+| 0x0550    | {Holy}             | 2    |
+| 0x0551    | {Death}            | 2    |
+| 0x0552    | {PoisonStatus}     | 2    |
+| 0x0553    | {Petrify}          | 2    |
+| 0x0554    | {Darkness}         | 2    |
+| 0x0555    | {Silence}          | 2    |
+| 0x0556    | {Berserk}          | 2    |
+| 0x0557    | {Zombie}           | 2    |
+| 0x0558    | {Sleep}            | 2    |
+| 0x0559    | {Slow}             | 2    |
+| 0x055a    | {Stop}             | 2    |
+| 0x055b    | {Curse}            | 2    |
+| 0x055c    | {Confuse}          | 2    |
+| 0x055d    | {Drain}            | 2    |
+
+## GenericCommand
+
+Correspond to 2 or 3 hexa values that activate a certain code from the game, so that does a specific action. 
+
+
