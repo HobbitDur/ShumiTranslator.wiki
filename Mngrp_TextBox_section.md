@@ -1,14 +1,15 @@
 # TextBox
+<img src="https://github.com/user-attachments/assets/6f73a84e-9cf3-4721-8d95-854a524f3270" width="300">
 
 TextBox are mainly found in the menu, for example for the tutorial.
 They can be composed of:
 
-* an ID
-* a title
-* a parent TextBox ID (the one we used to get to the current TextBox)
-* often different [cursor location id](FF8_char.md#cursor-location-id)
-* button info
-* and sometimes a left box id and/or a right box id to be able to move with the left or right cross.
+* An ID
+* A title
+* A parent TextBox ID (the one we used to get to the current TextBox)
+* Often different [cursor location id](FF8_char.md#cursor-location-id)
+* Button info
+* And sometimes a left box id and/or a right box id to be able to move with the left or right cross.
 
 There is 5 section with string info in it, but before those 5 sections there is a "Seek map" section which indicate the different position of a String Entry.
 
@@ -41,5 +42,5 @@ Then each string complex section is composed of the following data:
 | UInt16                      | 2                              | Left TextBox ID   | **0xFFFF** if no TextBox linked                                                                                 |
 | UInt16                      | 2                              | Right TextBox ID  | **0xFFFF** if no TextBox linked                                                                                 |
 | UInt16                      | 2                              | Entry\_Length     | Length of entry from start.                                                                                     |
-| [FF8 string](FF8_string.md) | Depends                        | Title             | The title of the TextBox, no offset specified to know the end <br/>The **0x00** determines the end of the title |
+| [FF8 string](FF8_string.md) | Depends                        | Title             | The title of the TextBox, no offset specified to know the end. <br/>The **0x00** determines the end of the title |
 | [FF8 string](FF8_string.md) | Entry\_Length - 8 - Title_size | TextBox content   | The text in the TextBox                                                                                         |
