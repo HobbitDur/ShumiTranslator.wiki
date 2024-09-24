@@ -7,6 +7,6 @@
 
 # String
 
-They are in [FF8 string](FF8_string.md) format 
+They are in [FF8 string](FF8_string) format 
 
 **\[Start of string location\]** = **\[Start of file\]** + **\[String offset value\]**

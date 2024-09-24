@@ -5,7 +5,7 @@ These files have a good deal of the Menu text.
 * tknmnes2.bin
 * tknmnes3.bin
 
-The data consist of a header that contains the __paddings__, corresponding to a number of string section. Each string section contains a list of offset, followed by the strings.
+The data consist of a header that contains the __paddings__, corresponding to the offset to string section. Each string section contains a list of offset, followed by the strings.
 
 # Header
 
@@ -25,6 +25,6 @@ The data consist of a header that contains the __paddings__, corresponding to a 
 
 ## String
 
-They are in [FF8 string](FF8_string.md) format 
+They are in [FF8 string](FF8_string) format 
 
 **\[Start of string location\]** = **\[Start of file\]** + **\[Padding value\]** + **\[String offset value\]**

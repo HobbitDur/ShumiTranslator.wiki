@@ -1,6 +1,6 @@
 ## Format
 
-Same format as: [Mngrp string section](mngrp_string_section.md)
+Same format as: [Mngrp string section](Mngrp_string_section.md)
 
 ## Contents
 

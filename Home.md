@@ -1,5 +1,5 @@
 # Presentation
-ShumiTranslator allows to modify lots of files in the game:
+ShumiTranslator allows to modify the following files in the game:
 * kernel.bin
 * namedic.bin
 * mngrp.bin
@@ -10,14 +10,13 @@ Each file has specific rules on how the file is architecture. There is also some
 This wiki aims to give all info about the FF8 Text in all files. For this it will be separated between the following sections:
 
 * Common logic
-  * FF8 character
-  * FF8Text
-* tkmnmesx.bin
-  * File architecture
+  * [FF8 character](FF8_char.md)
+  * [FF8 string](FF8_string.md)
+* [tkmnmes.bin](tkmnmes_bin.md)
 * m00x.bin and m00x.msg
-* Kernel.bin
-* Mngrp.bin
-  * File architecture
-  * mngrp string
-  * mngrp TextBox string
+* [Namedic.bin](Namedic_bin.md)
+* [Kernel.bin](https://github.com/DarkShinryu/doomtrain/wiki)
+* [Mngrp.bin](Mngrp_bin.md)
+  * [mngrp string](Mngrp_string_section.md)
+  * [mngrp TextBox](Mngrp_TextBox_section.md)
 

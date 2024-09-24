@@ -7,7 +7,7 @@ They can be composed of:
 * An ID
 * A title
 * A parent TextBox ID (the one we used to get to the current TextBox)
-* Often different [cursor location id](FF8_char.md#cursor-location-id)
+* Often different [cursor location id](ff8-char#cursor-location-id)
 * Button info
 * And sometimes a left box id and/or a right box id to be able to move with the left or right cross.
 
@@ -42,5 +42,5 @@ Then each string complex section is composed of the following data:
 | UInt16                      | 2                              | Left TextBox ID   | **0xFFFF** if no TextBox linked                                                                                 |
 | UInt16                      | 2                              | Right TextBox ID  | **0xFFFF** if no TextBox linked                                                                                 |
 | UInt16                      | 2                              | Entry\_Length     | Length of entry from start.                                                                                     |
-| [FF8 string](FF8_string.md) | Depends                        | Title             | The title of the TextBox, no offset specified to know the end. <br/>The **0x00** determines the end of the title |
-| [FF8 string](FF8_string.md) | Entry\_Length - 8 - Title_size | TextBox content   | The text in the TextBox                                                                                         |
+| [FF8 string](FF8_string) | Depends                        | Title             | The title of the TextBox, no offset specified to know the end. <br/>The **0x00** determines the end of the title |
+| [FF8 string](FF8_string) | Entry\_Length - 8 - Title_size | TextBox content   | The text in the TextBox                                                                                         |
