@@ -1,11 +1,7 @@
----
-title: Mngrp.bin
----
-
 This file is an archive which contains 117 files, that will be called section in this wiki.
 It is important to note that the independent files like tkmnmes, m00x.bin or m00x.msg are not used by the game even tho
 they exist. Only the data in mngrp is taken into account.
-Some section are pure data that are irrelevant for ShumiTranslator, they are just mention for archive purpose.
+Some sections are pure data that are irrelevant for ShumiTranslator, they are just mention for archive purpose.
 
 ## Mapped Data
 
@@ -49,42 +45,42 @@ Some section are pure data that are irrelevant for ShumiTranslator, they are jus
 | 35  | 0x182800 | 0xC800  | mag12.tim                                                  | Triple Triad tutorial                                                                        | No                              |
 | 36  | 0x18F000 | 0xC800  | mag13.tim                                                  | Battle tutorial                                                                              | No                              |
 | 37  | 0x19B800 | 0xC800  | mag14.tim                                                  | Battle tutorial                                                                              | No                              |
-| 38  | 0x1A8000 | 0x3000  | [strings_locations00.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 39  | 0x1AB000 | 0x800   | [strings_locations01.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 40  | 0x1AB800 | 0x1000  | [strings_locations02.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 41  | 0x1AC800 | 0x1000  | [strings_locations03.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 42  | 0x1AD800 | 0x800   | [strings_locations04.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 43  | 0x1AE000 | 0x800   | [strings_locations05.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 44  | 0x1AE800 | 0x800   | [strings_locations06.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 45  | 0x1AF000 | 0x800   | [strings_locations07.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 46  | 0x1AF800 | 0x800   | [strings_locations08.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 47  | 0x1B0000 | 0x800   | [strings_locations09.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 48  | 0x1B0800 | 0x800   | [strings_locations10.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 49  | 0x1B1000 | 0x800   | [strings_locations11.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 50  | 0x1B1800 | 0x800   | [strings_locations12.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 51  | 0x1B2000 | 0x800   | [strings_locations13.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 52  | 0x1B2800 | 0x800   | [strings_locations14.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 53  | 0x1B3000 | 0x800   | [strings_locations15.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 54  | 0x1B3800 | 0x800   | [strings_locations16.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 55  | 0x1B4000 | 0x800   | [strings_locations17.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 56  | 0x1B4800 | 0x800   | [strings_locations18.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 57  | 0x1B5000 | 0x800   | [strings_locations19.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 58  | 0x1B5800 | 0x800   | [strings_locations20.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 59  | 0x1B6000 | 0x800   | [strings_locations21.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 60  | 0x1B6800 | 0x800   | [strings_locations22.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 61  | 0x1B7000 | 0x800   | [strings_locations23.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 62  | 0x1B7800 | 0x800   | [strings_locations24.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 63  | 0x1B8000 | 0x800   | [strings_locations25.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 64  | 0x1B8800 | 0x800   | [strings_locations26.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 65  | 0x1B9000 | 0x800   | [strings_locations27.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 66  | 0x1B9800 | 0x800   | [strings_locations28.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 67  | 0x1BA000 | 0x800   | [strings_locations29.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 68  | 0x1BA800 | 0x800   | [strings_locations30.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 69  | 0x1BB000 | 0x800   | [strings_locations31.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 70  | 0x1BB800 | 0x800   | [strings_locations32.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 71  | 0x1BC000 | 0x800   | [strings_locations33.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 72  | 0x1BC800 | 0x800   | [strings_locations34.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 73  | 0x1BD000 | 0x800   | [strings_locations35.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
+| 38  | 0x1A8000 | 0x3000  | [strings_locations00.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 39  | 0x1AB000 | 0x800   | [strings_locations01.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 40  | 0x1AB800 | 0x1000  | [strings_locations02.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 41  | 0x1AC800 | 0x1000  | [strings_locations03.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 42  | 0x1AD800 | 0x800   | [strings_locations04.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 43  | 0x1AE000 | 0x800   | [strings_locations05.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 44  | 0x1AE800 | 0x800   | [strings_locations06.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 45  | 0x1AF000 | 0x800   | [strings_locations07.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 46  | 0x1AF800 | 0x800   | [strings_locations08.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 47  | 0x1B0000 | 0x800   | [strings_locations09.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 48  | 0x1B0800 | 0x800   | [strings_locations10.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 49  | 0x1B1000 | 0x800   | [strings_locations11.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 50  | 0x1B1800 | 0x800   | [strings_locations12.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 51  | 0x1B2000 | 0x800   | [strings_locations13.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 52  | 0x1B2800 | 0x800   | [strings_locations14.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 53  | 0x1B3000 | 0x800   | [strings_locations15.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 54  | 0x1B3800 | 0x800   | [strings_locations16.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 55  | 0x1B4000 | 0x800   | [strings_locations17.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 56  | 0x1B4800 | 0x800   | [strings_locations18.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 57  | 0x1B5000 | 0x800   | [strings_locations19.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 58  | 0x1B5800 | 0x800   | [strings_locations20.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 59  | 0x1B6000 | 0x800   | [strings_locations21.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 60  | 0x1B6800 | 0x800   | [strings_locations22.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 61  | 0x1B7000 | 0x800   | [strings_locations23.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 62  | 0x1B7800 | 0x800   | [strings_locations24.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 63  | 0x1B8000 | 0x800   | [strings_locations25.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 64  | 0x1B8800 | 0x800   | [strings_locations26.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 65  | 0x1B9000 | 0x800   | [strings_locations27.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 66  | 0x1B9800 | 0x800   | [strings_locations28.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 67  | 0x1BA000 | 0x800   | [strings_locations29.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 68  | 0x1BA800 | 0x800   | [strings_locations30.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 69  | 0x1BB000 | 0x800   | [strings_locations31.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 70  | 0x1BB800 | 0x800   | [strings_locations32.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 71  | 0x1BC000 | 0x800   | [strings_locations33.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 72  | 0x1BC800 | 0x800   | [strings_locations34.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
+| 73  | 0x1BD000 | 0x800   | [strings_locations35.bin](Menu_mngrp_strings_locations.md) | Test seed                                                                                    | Yes                             |
 | 74  | 0x1BD800 | 0x800   | [Complex_Map.bin](Menu_mngrp_complex_strings.md)           | Map for Complex Strings 00-05                                                                | Yes                             |
 | 75  | 0x1BE000 | 0x4800  | [Complex_strings00.bin](Menu_mngrp_complex_strings.md)     | Encoded string archive.                                                                      | Yes                             |
 | 76  | 0x1C2800 | 0x4000  | [Complex_strings01.bin](Menu_mngrp_complex_strings.md)     | Encoded string archive.                                                                      | Yes                             |
@@ -92,14 +88,14 @@ Some section are pure data that are irrelevant for ShumiTranslator, they are jus
 | 78  | 0x1CB000 | 0x4000  | [Complex_strings03.bin](Menu_mngrp_complex_strings.md)     | Encoded string archive.                                                                      | Yes                             |
 | 79  | 0x1CF000 | 0x2800  | [Complex_strings04.bin](Menu_mngrp_complex_strings.md)     | Encoded string archive.                                                                      | Yes                             |
 | 80  | 0x1D1800 | 0x4800  | [Complex_strings05.bin](Menu_mngrp_complex_strings.md)     | Encoded string archive.                                                                      | Yes                             |
-| 81  | 0x1D6000 | 0x1000  | [strings_locations36.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 82  | 0x1D7000 | 0x800   | [strings_locations37.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 83  | 0x1D7800 | 0x800   | [strings_locations38.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 84  | 0x1D8000 | 0x800   | [strings_locations39.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 85  | 0x1D8800 | 0x800   | [strings_locations40.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 86  | 0x1D9000 | 0x800   | [strings_locations41.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 87  | 0x1D9800 | 0x800   | [strings_locations42.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
-| 88  | 0x1DA000 | 0x800   | [strings_locations43.bin](Menu_mngrp_strings_locations.md) | Encoded string archive.<br/> Has location values before strings.<br/> Strings end with 0x00. | Yes                             |
+| 81  | 0x1D6000 | 0x1000  | [strings_locations36.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 82  | 0x1D7000 | 0x800   | [strings_locations37.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 83  | 0x1D7800 | 0x800   | [strings_locations38.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 84  | 0x1D8000 | 0x800   | [strings_locations39.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 85  | 0x1D8800 | 0x800   | [strings_locations40.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 86  | 0x1D9000 | 0x800   | [strings_locations41.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 87  | 0x1D9800 | 0x800   | [strings_locations42.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
+| 88  | 0x1DA000 | 0x800   | [strings_locations43.bin](Menu_mngrp_strings_locations.md) | Text menu                                                                                    | Yes                             |
 | 89  | 0x1DA800 | 0x800   |                                                            |                                                                                              | No                              |
 | 90  | 0x1DB000 | 0x800   |                                                            |                                                                                              | No                              |
 | 91  | 0x1DB800 | 0x800   |                                                            |                                                                                              | No                              |

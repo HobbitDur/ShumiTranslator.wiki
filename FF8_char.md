@@ -1,9 +1,3 @@
----
-title: FF8 Char
----
-
-[TOC]
-
 # Font files
 
 FF8 character are part of a font file. A font file define what are the characters that the game understand, and which
@@ -16,7 +10,7 @@ There is several different font files for FF8, depending on the language. Mainly
   with [FF8GameData font](https://github.com/HobbitDur/FF8GameData/blob/master/Resources/sysfnt.txt)
 
 The [FF8GameData repository](https://github.com/HobbitDur/FF8GameData/) contains lots of data from the game and should
-be up to date with all new knowledge.
+be up-to-date with all new knowledge.
 
 # Char
 
@@ -230,7 +224,7 @@ Correspond to 2 hex values that are replaced by a long string. For example, 0x0c
 surround the string in {}.
 The list can be found
 in [FF8GameData sysfnt info](https://github.com/HobbitDur/FF8GameData/blob/master/Resources/sysfnt_data.json)
-In this sub category, there is several sub section (with some not yet discovered)
+In this sub category, there is several subsection (with some not yet discovered)
 
 ### Location
 
@@ -239,14 +233,14 @@ List of possible values:
 
 | Hex value | Char       | Size |
 |-----------|------------|------|
-| 0e20      | {Galbadia} | 2    |
-| 0e21      | {Esthar}   | 2    |
-| 0e22      | {Balamb}   | 2    |
-| 0e23      | {Dollet}   | 2    |
-| 0e24      | {Timber}   | 2    |
-| 0e25      | {Trabia}   | 2    |
-| 0e26      | {Centra}   | 2    |
-| 0e27      | {Horizon}  | 2    |
+| 0x0e20    | {Galbadia} | 2    |
+| 0x0e21    | {Esthar}   | 2    |
+| 0x0e22    | {Balamb}   | 2    |
+| 0x0e23    | {Dollet}   | 2    |
+| 0x0e24    | {Timber}   | 2    |
+| 0x0e25    | {Trabia}   | 2    |
+| 0x0e26    | {Centra}   | 2    |
+| 0x0e27    | {Horizon}  | 2    |
 
 ### Icons
 
@@ -318,8 +312,110 @@ List of possible values:
 | 0x055c    | {Confuse}          | 2    |
 | 0x055d    | {Drain}            | 2    |
 
+### Colors
+
+Hex value: 0x06
+List of possible values:
+
+| Hex value | Char            | Size |
+|-----------|-----------------|------|
+| 0x0620    | {Darkgrey}      | 2    |
+| 0x0621    | {Grey}          | 2    |
+| 0x0622    | {Yellow}        | 2    |
+| 0x0623    | {Red}           | 2    |
+| 0x0624    | {Green}         | 2    |
+| 0x0625    | {Blue}          | 2    |
+| 0x0626    | {Purple}        | 2    |
+| 0x0627    | {White}         | 2    |
+| 0x0628    | {DarkgreyBlink} | 2    |
+| 0x0629    | {GreyBlink}     | 2    |
+| 0x062a    | {YellowBlink}   | 2    |
+| 0x062b    | {RedBlink}      | 2    |
+| 0x062c    | {GreenBlink}    | 2    |
+| 0x062d    | {BlueBlink}     | 2    |
+| 0x062e    | {PurpleBlink}   | 2    |
+| 0x062f    | {WhiteBlink}    | 2    |
+
+### Characters
+
+Hex value: 0x03
+List of possible values:
+
+| Hex value | Char      | Size |
+|-----------|-----------|------|
+| 0x0330    | {Squall}  | 2    |
+| 0x0331    | {Zell}    | 2    |
+| 0x0332    | {Irvine}  | 2    |
+| 0x0333    | {Quistis} | 2    |
+| 0x0334    | {Rinoa}   | 2    |
+| 0x0335    | {Selphie} | 2    |
+| 0x0336    | {Seifer}  | 2    |
+| 0x0337    | {Edea}    | 2    |
+| 0x0338    | {Laguna}  | 2    |
+| 0x0339    | {Kiros}   | 2    |
+| 0x033a    | {Ward}    | 2    |
+| 0x0340    | {Angelo}  | 2    |
+| 0x0350    | {Griever} | 2    |
+| 0x0360    | {Boko}    | 2    |
+
+### Guardian force
+
+Hex value: 0x0c
+List of possible values:
+
+| Hex value | Char        | Size |
+|-----------|-------------|------|
+| 0x0c60    | {Quezacotl} | 2    |
+| 0x0c61    | {Shiva}     | 2    |
+| 0x0c62    | {Ifrit}     | 2    |
+| 0x0c63    | {Sire}      | 2    |
+| 0x0c64    | {Brothers}  | 2    |
+| 0x0c65    | {Diablos}   | 2    |
+| 0x0c66    | {Carbuncle} | 2    |
+| 0x0c67    | {Leviathan} | 2    |
+| 0x0c68    | {Pandemona} | 2    |
+| 0x0c69    | {Cerberus}  | 2    |
+| 0x0c6a    | {Alexander} | 2    |
+| 0x0c6b    | {Doomtrain} | 2    |
+| 0x0c6c    | {Bahamut}   | 2    |
+| 0x0c6d    | {Cactuar}   | 2    |
+| 0x0c6e    | {Tonberry}  | 2    |
+| 0x0c6f    | {Eden}      | 2    |
+
 ## GenericCommand
 
-Correspond to 2 or 3 hexa values that activate a certain code from the game, so that does a specific action. 
+Correspond to 2 or 3 hexa values that activate a certain code from the game, so that does a specific action.
+
+### End of string, New page
+
+The new page is a special one on himself, I don't know for sure what it does exactly, but should create a "new page"
+The end of string is an empty character, but that is stored in hex as 0x00 to tell the game the string is over.
+See [FF8 string format](FF8_string.md) for more info
+
+| Hex value | Char      | Size |
+|-----------|-----------|------|
+| 0x00      |           | 1    |
+| 0x01      | {NewPage} | 1    |
+
+### Cursor location ID
+
+In the game the cursor can be placed at many places. There is one ID per different text possibility, considering all game possibilities.
+So even though you can see only few in a single page, on each page the different possible position have a unique ID.
+
+The hex value for a cursor location ID is 0x0b, followed by either 1 or 2 bytes depending on the complexity of the ID (there is one byte for the Yes No
+question, and 2 when multiples choices)
+
+| Hex value | Char                          | Size   |
+|-----------|-------------------------------|--------|
+| 0x0b      | {cursor_location_id:0x..(..)} | 2 or 3 |
+
+### Generic var
+
+The hex value for a generic var is 0x0a. It can be of size 2 or 3, we didn't reference all values yet.
+
+| Hex value | Char         | Size   |
+|-----------|--------------|--------|
+| 0x0a      | {0x0a..(..)} | 2 or 3 |
+
 
 

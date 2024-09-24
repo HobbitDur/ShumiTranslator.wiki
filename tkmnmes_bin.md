@@ -1,7 +1,3 @@
----
-title: Tkmnmes.bin
----
-
 These files have a good deal of the Menu text.
 
 3 files are concerned:
@@ -13,21 +9,22 @@ The data consist of a header that contains the __paddings__, corresponding to a 
 
 # Header
 
-| Type   | Size          | Value     | Description                                                                                                                      |
-|--------|---------------|-----------|----------------------------------------------------------------------------------------------------------------------------------|
-| UInt16 | 2             | Pad_Count | The number of padding. Always **16**                                                                                             |
-| UInt16 | 2 * Pad_count | Paddings  | The padding value leads to the start of string offsets.<br/> Can be **0x00** (ignore those). <br/> First one is usually **0x36** |
+| Type   | Size          | Value     | Description                                                                                                               |
+|--------|---------------|-----------|---------------------------------------------------------------------------------------------------------------------------|
+| UInt16 | 2             | Pad_Count | The number of padding. Always **16**.                                                                                     |
+| UInt16 | 2 * Pad_count | Paddings  | The padding value leads to the start of string offsets.<br/> **0x00** must be ignored.  |
 
 # String section
 
 ## String Offsets
 
-| Type   | Size               | Value         | Description                                                               |
-|--------|--------------------|---------------|---------------------------------------------------------------------------|
-| UInt16 | 2                  | Offset\_Count | Number of offsets before strings start                                    |
-| UInt16 | 2 \* Offset\_count | Offsets       | The offset value points to start of a string Can be **0x00** ignore those |
+| Type   | Size               | Value         | Description                                                                   |
+|--------|--------------------|---------------|-------------------------------------------------------------------------------|
+| UInt16 | 2                  | Offset\_Count | Number of offsets before strings start                                        |
+| UInt16 | 2 \* Offset\_count | Offsets       | The offset to the string.<br/> If the offset is **0x00**, it must be ignored. |
 
 ## String
 
-They are in [FF8Text](FF8_format.md).   format 
+They are in [FF8 string](FF8_string.md) format 
+
 **\[Start of string location\]** = **\[Start of file\]** + **\[Padding value\]** + **\[String offset value\]**
