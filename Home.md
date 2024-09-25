@@ -12,11 +12,13 @@ This wiki aims to give all info about the FF8 Text in all files. For this it wil
 * Common logic
   * [[FF8 character|FF8_char]]
   * [[FF8 string|FF8_string]]
-* [[tkmnmes.bin|tkmnmes_bin]]
+
 * [[m00x.bin and m00x.msg|m00x]]
 * [[Namedic.bin|Namedic_bin]]
 * [Kernel.bin](https://github.com/DarkShinryu/doomtrain/wiki)
 * [[Mngrp.bin|Mngrp_bin]]
+  * [[tkmnmes.bin|tkmnmes_bin]]
   * [[mngrp string|Mngrp_string_section]]
   * [[mngrp TextBox|Mngrp_TextBox_section]]
+
 
