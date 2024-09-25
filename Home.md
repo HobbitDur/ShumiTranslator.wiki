@@ -3,6 +3,7 @@ ShumiTranslator allows to modify the following files in the game:
 * kernel.bin
 * namedic.bin
 * mngrp.bin
+* tkmnmes.bin
 
 This tool only modifies the FF8 text. It modifies some "data" as every string is linked to an offset that indicate the position, but it doesn't intend to modify the value that some files hold (for example the damage value in kernel.bin)
 
