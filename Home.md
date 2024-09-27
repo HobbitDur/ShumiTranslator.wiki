@@ -17,6 +17,7 @@ This wiki aims to give all info about the FF8 Text in all files. For this it wil
 * [[Namedic.bin|Namedic_bin]]
 * [Kernel.bin](https://github.com/DarkShinryu/doomtrain/wiki)
 * [[Mngrp.bin|Mngrp_bin]]
+  * [[Mngrphd.bin|Mngrphd_bin]]
   * [[tkmnmes.bin|tkmnmes_bin]]
   * [[mngrp string|Mngrp_string_section]]
   * [[mngrp TextBox|Mngrp_TextBox_section]]
