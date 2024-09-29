@@ -21,7 +21,7 @@ The data consist of a header that contains the __paddings__, corresponding to th
 | Type   | Size               | Value         | Description                                                                   |
 |--------|--------------------|---------------|-------------------------------------------------------------------------------|
 | UInt16 | 2                  | Offset\_Count | Number of offsets before strings start                                        |
-| UInt16 | 2 \* Offset\_count | Offsets       | The offset to the string.<br/> If the offset is **0x00**, it must be ignored. |
+| UInt16 | 2 \* Offset\_count | Offsets       | The offset to the string.<br/> If the offset is **0x0000**, it must be ignored. |
 
 ## String
 
