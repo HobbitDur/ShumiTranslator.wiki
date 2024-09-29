@@ -13,8 +13,8 @@ The definition of this file with the different offset and size is determine by [
 
 | Pos | Seek     | Size    | Filename                                             | Content of the section                                                                  | Present in <br/>ShumiTranslator | 
 |-----|----------|---------|------------------------------------------------------|-----------------------------------------------------------------------------------------|---------------------------------|
-| 0   | 0x800    | 0x800   | [[tkmnmes1.bin\|tkmnmes_bin]]                        | Menu text                                                                               | Yes                             |
-| 1   | 0x1800   | 0x1800  | [[tkmnmes2.bin\|tkmnmes_bin]]                        | Menu text                                                                               | Yes                             |
+| 0   | 0x0      | 0x800   | [[tkmnmes1.bin\|tkmnmes_bin]]                        | Menu text                                                                               | Yes                             |
+| 1   | 0x800    | 0x1800  | [[tkmnmes2.bin\|tkmnmes_bin]]                        | Menu text                                                                               | Yes                             |
 | 2   | 0x2000   | 0x2000  | [[tkmnmes3.bin\|tkmnmes_bin]]                        | Menu text                                                                               | Yes                             |
 | 3   | 0x4000   | 0xE000  |                                                      |                                                                                         | No                              |
 | 4   | 0x12000  | 0x1000  |                                                      |                                                                                         | No                              |
