@@ -3,7 +3,7 @@
 | Type                    | Size               | Value         | Description                                                                   |
 |-------------------------|--------------------|---------------|-------------------------------------------------------------------------------|
 | UInt16                  | 2                  | Offset\_Count | Number of offsets before strings start                                        |
-| UInt16\[Offset\_Count\] | 2 \* Offset\_count | Offsets       | The offset value points to start of a string. <br/> **0x00** must be ignored. |
+| UInt16\[Offset\_Count\] | 2 \* Offset\_count | Offsets       | The offset value points to start of a string. <br/> **0x0000** must be ignored. |
 
 # String
 
