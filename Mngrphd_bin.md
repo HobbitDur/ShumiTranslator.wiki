@@ -1,6 +1,6 @@
 This is the map for [[mngrp.bin|Mngrp_bin]]. Locations to data and the size of the section.
 
-Useless entry (with size = 0 or offset = 0xFF) need to be kept or the game crash.
+Useless entry (with size = 0 or seek = 0xFF) need to be kept or the game crash.
 
 ## Entry
 
