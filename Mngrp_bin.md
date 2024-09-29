@@ -1,7 +1,13 @@
 This file is an archive which contains 117 files, that will be called section in this wiki.
+
 It is important to note that the independent files like tkmnmes, m00x.bin or m00x.msg are not used by the game even tho
 they exist. Only the data in mngrp is taken into account.
+
 Some sections are pure data that are irrelevant for ShumiTranslator, they are just mention for archive purpose.
+
+This section list is for the english version. Others language should have the same sections buut not the same size or offset.
+
+The definition of this file with the different offset and size is determine by [[Mngrphd.bin|Mngrphd_bin]].
 
 ## Mapped Data
 
