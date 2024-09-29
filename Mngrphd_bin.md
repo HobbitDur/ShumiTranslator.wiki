@@ -2,7 +2,7 @@ This is the map for [[mngrp.bin|Mngrp_bin]]. Locations to data and the size of t
 
 Useless entry (with size = 0 or seek = 0xFF) need to be kept or the game crash.
 
-There is 255 sections with 117 usefull section.
+There is 255 sections with 117 useful section.
 
 ## Entry
 
