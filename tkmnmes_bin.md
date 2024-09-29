@@ -12,7 +12,7 @@ The data consist of a header that contains the __paddings__, corresponding to th
 | Type   | Size          | Value     | Description                                                                                                               |
 |--------|---------------|-----------|---------------------------------------------------------------------------------------------------------------------------|
 | UInt16 | 2             | Pad_Count | The number of padding. Always **16**.                                                                                     |
-| UInt16 | 2 * Pad_count | Paddings  | The padding value leads to the start of string offsets.<br/> **0x00** must be ignored.  |
+| UInt16 | 2 * Pad_count | Paddings  | The padding value leads to the start of string offsets.<br/> **0x0000** must be ignored.  |
 
 # String section
 
