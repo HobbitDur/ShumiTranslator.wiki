@@ -17,6 +17,6 @@ The data consist of a header that contains the __paddings__, corresponding to th
 | UInt16 | 2 * Pad_count | Paddings  | The padding value leads to the start of string offsets.<br/> **0x0000** must be ignored.  |
 
 # String section
-Contains a  [[Mngrp string|Mngrp_string_section]]
+Each string section correspond to a [[Mngrp string|Mngrp_string_section]]
 
 **\[Start of string location\]** = **\[Start of file\]** + **\[Padding value\]** + **\[String offset value\]**
