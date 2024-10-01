@@ -9,4 +9,4 @@
 
 They are in [FF8 string](FF8_string) format 
 
-**\[Start of string location\]** = **\[Start of file\]** + **\[String offset value\]**
+**\[Start of string location\]** = **\[Start of section\]** + **\[String offset value\]**
