@@ -17,16 +17,6 @@ The data consist of a header that contains the __paddings__, corresponding to th
 | UInt16 | 2 * Pad_count | Paddings  | The padding value leads to the start of string offsets.<br/> **0x0000** must be ignored.  |
 
 # String section
-
-## String Offsets
-
-| Type   | Size               | Value         | Description                                                                   |
-|--------|--------------------|---------------|-------------------------------------------------------------------------------|
-| UInt16 | 2                  | Offset\_Count | Number of offsets before strings start                                        |
-| UInt16 | 2 \* Offset\_count | Offsets       | The offset to the string.<br/> If the offset is **0x0000**, it must be ignored. |
-
-## String
-
-They are in [FF8 string](FF8_string) format 
+Contains a  [[Mngrp string|Mngrp_string_section]]
 
 **\[Start of string location\]** = **\[Start of file\]** + **\[Padding value\]** + **\[String offset value\]**
