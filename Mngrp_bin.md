@@ -119,7 +119,7 @@ The definition of this file with the different offset and size is determine by [
 | 103 | 0x1F9800 | 0xC800  | mag17.tim                                            | Tutorial image                                                                          | No                              |
 | 104 | 0x206000 | 0xC800  | mag18.tim                                            | Chocobo world sketch cartoon                                                            | No                              |
 | 105 | 0x212800 | 0xC800  | mag19.tim                                            | Chocobo world sketch cartoon.<br/> Duplicate of 0x206000                                | No                              |
-| 106 | 0x21F000 | 0xC800  | [[m000.bin\|m00x]]                                   | Locations for msg file and Refine values.                                               | Yes                             |
+| 106 | 0x21F000 | 0x800  | [[m000.bin\|m00x]]                                   | Locations for msg file and Refine values.                                               | Yes                             |
 | 107 | 0x21F800 | 0x800   | [[m001.bin\|m00x]]                                   | Locations for msg file and Refine values.                                               | Yes                             |
 | 108 | 0x220000 | 0x800   | [[m002.bin\|m00x]]                                   | Locations for msg file and Refine values.                                               | Yes                             |
 | 109 | 0x220800 | 0x800   | [[m003.bin\|m00x]]                                   | Locations for msg file and Refine values.                                               | Yes                             |
