@@ -5,9 +5,11 @@ they exist. Only the data in mngrp is taken into account.
 
 Some sections are pure data that are irrelevant for ShumiTranslator, they are just mention for archive purpose.
 
-This section list is for the english version. Others language should have the same sections buut not the same size or offset.
+This section list is for the english version. Others language should have the same sections but not the same size or offset.
 
 The definition of this file with the different offset and size is determine by [[Mngrphd.bin|Mngrphd_bin]].
+
+If the file is modified, it is important to note that all sections need a size multiple of 256. You can fill it with 0 if needed.
 
 ## Mapped Data
 
