@@ -41,6 +41,6 @@ Then each string complex section is composed of the following data:
 | UInt16                      | 2                              | Parent TextBox ID | **0xFFFF** for the first TextBox                                                                                |
 | UInt16                      | 2                              | Left TextBox ID   | **0xFFFF** if no TextBox linked                                                                                 |
 | UInt16                      | 2                              | Right TextBox ID  | **0xFFFF** if no TextBox linked                                                                                 |
-| UInt16                      | 2                              | Entry\_Length     | Length of entry from start.                                                                                     |
+| UInt16                      | 2                              | Entry\_Length     | Length of entry from start minus 1.                                                                                     |
 | [FF8 string](FF8_string) | Depends                        | Title             | The title of the TextBox, no offset specified to know the end. <br/>The **0x00** determines the end of the title |
 | [FF8 string](FF8_string) | Entry\_Length - 8 - Title_size | TextBox content   | The text in the TextBox                                                                                         |
