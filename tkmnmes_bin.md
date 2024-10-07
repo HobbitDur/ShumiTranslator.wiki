@@ -11,6 +11,8 @@ The data consist of a header that contains the __paddings__, corresponding to th
 
 # Header
 
+Padding values **0x0000** must be ignored when reading but must be kept in the same place when writting.
+
 | Type   | Size          | Value     | Description                                                                                                               |
 |--------|---------------|-----------|---------------------------------------------------------------------------------------------------------------------------|
 | UInt16 | 2             | Pad_Count | The number of padding. Always **16**.<br/>The real number of padding is the value read + 1 (so 17 in unmodified file).                                                                                    |
