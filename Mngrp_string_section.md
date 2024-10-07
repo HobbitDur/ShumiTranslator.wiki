@@ -1,5 +1,7 @@
 # Header String Offsets
 
+Offset with value **0x0000** must be ignored when reading, but they must stay in place when writting, they cannot be removed.
+
 | Type                    | Size               | Value         | Description                                                                   |
 |-------------------------|--------------------|---------------|-------------------------------------------------------------------------------|
 | UInt16                  | 2                  | Offset\_Count | Number of offsets before strings start                                        |
