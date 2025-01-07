@@ -226,91 +226,171 @@ The list can be found
 in [FF8GameData sysfnt info](https://github.com/HobbitDur/FF8GameData/blob/master/Resources/sysfnt_data.json)
 In this sub category, there is several subsection (with some not yet discovered)
 
-### Location
-
+### Location and generic text (changing depending of languages)
+This values are full word that are shorted in just 2 bytes of data to compress.
+Location are variable that depends of the language.
 Hex value: 0x0e
 List of possible values:
 
-| Hex value | Char       | Size |
-|-----------|------------|------|
-| 0x0e20    | {Galbadia} | 2    |
-| 0x0e21    | {Esthar}   | 2    |
-| 0x0e22    | {Balamb}   | 2    |
-| 0x0e23    | {Dollet}   | 2    |
-| 0x0e24    | {Timber}   | 2    |
-| 0x0e25    | {Trabia}   | 2    |
-| 0x0e26    | {Centra}   | 2    |
-| 0x0e27    | {Horizon}  | 2    |
+| Hex value | Char                    | Size |
+|-----------|-------------------------|------|
+| 0x0e20    | {Galbadia}              | 2    |
+| 0x0e21    | {Esthar}                | 2    |
+| 0x0e22    | {Balamb}                | 2    |
+| 0x0e23    | {Dollet}                | 2    |
+| 0x0e24    | {Timber}                | 2    |
+| 0x0e25    | {Trabia}                | 2    |
+| 0x0e26    | {Centra}                | 2    |
+| 0x0e27    | {Horizon}               | 2    |
+| 0x0e28    | {East Academy}          | 2    |
+| 0x0e29    | {Desert Prison}         | 2    |
+| 0x0e2a    | {Trabia Garden}         | 2    |
+| 0x0e2b    | {Lunar Base}            | 2    |
+| 0x0e2c    | {Shumi Village}         | 2    |
+| 0x0e2d    | {Deling City}           | 2    |
+| 0x0e2e    | {Balamb Garden}         | 2    |
+| 0x0e2f    | {East Academy Station}  | 2    |
+| 0x0e30    | {Dolet Station}         | 2    |
+| 0x0e31    | {Desert Prison Station} | 2    |
+| 0x0e32    | {Lunar Gate}            | 2    |
+| 0x0e33    | {Restores}              | 2    |
+| 0x0e34    | {status}                | 2    |
+| 0x0e35    | {learns}                | 2    |
+| 0x0e36    | {ability}               | 2    |
+| 0x0e37    | {Magic}                 | 2    |
+| 0x0e38    | {Refine}                | 2    |
+| 0x0e39    | {Junctions}             | 2    |
+| 0x0e3a    | {Raises}                | 2    |
+| 0x0e3b    | {command}               | 2    |
+| 0x0e3c    | {Magazine}              | 2    |
+| 0x0e3d    | {Ultimecia Castle}      | 2    |
+| 0x0e3f    | {Deling}                | 2    |
 
 ### Icons
 
 Hex value: 0x0e
 List of possible values:
 
-| Hex value | Char               | Size |
-|-----------|--------------------|------|
-| 0x0520    | {L2}               | 2    |
-| 0x0521    | {R2}               | 2    |
-| 0x0522    | {L1}               | 2    |
-| 0x0523    | {R1}               | 2    |
-| 0x0524    | {Circle}           | 2    |
-| 0x0525    | {Triangle}         | 2    |
-| 0x0526    | {X}                | 2    |
-| 0x0527    | {Square}           | 2    |
-| 0x0528    | {0x0528:Unknown}   | 2    |
-| 0x0529    | {0x0529:Unknown}   | 2    |
-| 0x052a    | {0x052a:Unknown}   | 2    |
-| 0x052b    | {0x052b:Unknown}   | 2    |
-| 0x052c    | {CrossTop}         | 2    |
-| 0x052d    | {CrossRight}       | 2    |
-| 0x052e    | {CrossDown}        | 2    |
-| 0x052f    | {CrossLeft}        | 2    |
-| 0x0530    | {0x0530:Unknown}   | 2    |
-| 0x0531    | {0x0531:Unknown}   | 2    |
-| 0x0532    | {0x0532:Unknown}   | 2    |
-| 0x0533    | {0x0533:Unknown}   | 2    |
-| 0x0534    | {0x0534:Unknown}   | 2    |
-| 0x0535    | {0x0535:Unknown}   | 2    |
-| 0x0536    | {0x0536:Unknown}   | 2    |
-| 0x0537    | {0x0537:Unknown}   | 2    |
-| 0x0538    | {Select}           | 2    |
-| 0x0539    | {0x0539:Unknown}   | 2    |
-| 0x053a    | {0x053a:Unknown}   | 2    |
-| 0x053b    | {START}            | 2    |
-| 0x053c    | {0x053c:Unknown}   | 2    |
-| 0x053d    | {0x053d:Unknown}   | 2    |
-| 0x053e    | {0x053e:Unknown}   | 2    |
-| 0x053f    | {0x053f:Unknown}   | 2    |
-| 0x0540    | {MagicJunctioned}  | 2    |
-| 0x0541    | {LimitBreakArrow}  | 2    |
-| 0x0542    | {JunctionAbility}  | 2    |
-| 0x0543    | {CommandAbility}   | 2    |
-| 0x0544    | {0x0545:Unknown}   | 2    |
-| 0x0545    | {CharacterAbility} | 2    |
-| 0x0546    | {PartyAbility}     | 2    |
-| 0x0547    | {GFAbility}        | 2    |
-| 0x0548    | {MenuAbility}      | 2    |
-| 0x0549    | {Fire}             | 2    |
-| 0x054a    | {Ice}              | 2    |
-| 0x054b    | {Thunder}          | 2    |
-| 0x054c    | {Earth}            | 2    |
-| 0x054d    | {PoisonType}       | 2    |
-| 0x054e    | {Wind}             | 2    |
-| 0x054f    | {Water}            | 2    |
-| 0x0550    | {Holy}             | 2    |
-| 0x0551    | {Death}            | 2    |
-| 0x0552    | {PoisonStatus}     | 2    |
-| 0x0553    | {Petrify}          | 2    |
-| 0x0554    | {Darkness}         | 2    |
-| 0x0555    | {Silence}          | 2    |
-| 0x0556    | {Berserk}          | 2    |
-| 0x0557    | {Zombie}           | 2    |
-| 0x0558    | {Sleep}            | 2    |
-| 0x0559    | {Slow}             | 2    |
-| 0x055a    | {Stop}             | 2    |
-| 0x055b    | {Curse}            | 2    |
-| 0x055c    | {Confuse}          | 2    |
-| 0x055d    | {Drain}            | 2    |
+| Hex value | Char                     | Size |
+|-----------|--------------------------|------|
+| 0x0500    | {Selector}               | 2    |
+| 0x0501    | {Selector}               | 2    |
+| 0x0502    | {Selector}               | 2    |
+| 0x0503    | {Selector}               | 2    |
+| 0x0504    | {Selector}               | 2    |
+| 0x0505    | {Selector}               | 2    |
+| 0x0511    | {Selector}               | 2    |
+| 0x0512    | {Selector}               | 2    |
+| 0x0513    | {Selector}               | 2    |
+| 0x0514    | {Selector}               | 2    |
+| 0x0515    | {Selector}               | 2    |
+| 0x0516    | {Selector}               | 2    |
+| 0x0517    | {Selector}               | 2    |
+| 0x0518    | {Selector}               | 2    |
+| 0x0519    | {Selector}               | 2    |
+| 0x051a    | {Selector}               | 2    |
+| 0x051b    | {Selector}               | 2    |
+| 0x051c    | {Selector}               | 2    |
+| 0x051d    | {Selector}               | 2    |
+| 0x051e    | {Selector}               | 2    |
+| 0x051f    | {Selector}               | 2    |
+| 0x0520    | {L2}                     | 2    |
+| 0x0521    | {R2}                     | 2    |
+| 0x0522    | {L1}                     | 2    |
+| 0x0523    | {R1}                     | 2    |
+| 0x0524    | {Circle}                 | 2    |
+| 0x0525    | {Triangle}               | 2    |
+| 0x0526    | {X}                      | 2    |
+| 0x0527    | {Square}                 | 2    |
+| 0x0528    | {SELECT}                 | 2    |
+| 0x0529    | {0x0529:None}            | 2    |
+| 0x052a    | {0x052a:None}            | 2    |
+| 0x052b    | {START}                  | 2    |
+| 0x052c    | {CrossTop}               | 2    |
+| 0x052d    | {CrossRight}             | 2    |
+| 0x052e    | {CrossDown}              | 2    |
+| 0x052f    | {CrossLeft}              | 2    |
+| 0x0530    | {L2}                     | 2    |
+| 0x0531    | {R2}                     | 2    |
+| 0x0532    | {L1}                     | 2    |
+| 0x0533    | {R1}                     | 2    |
+| 0x0534    | {Circle}                 | 2    |
+| 0x0535    | {Triangle}               | 2    |
+| 0x0536    | {X}                      | 2    |
+| 0x0537    | {Square}                 | 2    |
+| 0x0538    | {SELECT}                 | 2    |
+| 0x0539    | {0x0539:None}            | 2    |
+| 0x053a    | {0x053a:None}            | 2    |
+| 0x053b    | {START}                  | 2    |
+| 0x053c    | {CrossTop}               | 2    |
+| 0x053d    | {CrossRight}             | 2    |
+| 0x053e    | {CrossDown}              | 2    |
+| 0x053f    | {CrossLeft}              | 2    |
+| 0x0540    | {0x0540:None}            | 2    |
+| 0x0541    | {MagicJunctioned}        | 2    |
+| 0x0542    | {LimitBreakArrow}        | 2    |
+| 0x0543    | {GreenStar}              | 2    |
+| 0x0544    | {YellowStar(InMainTeam)} | 2    |
+| 0x0545    | {JunctionAbility}        | 2    |
+| 0x0546    | {CommandAbility}         | 2    |
+| 0x0547    | {CharacterAbility}       | 2    |
+| 0x0548    | {CharacterAbility}       | 2    |
+| 0x0549    | {PartyAbility}           | 2    |
+| 0x054a    | {GFAbility}              | 2    |
+| 0x054b    | {MenuAbility}            | 2    |
+| 0x054c    | {Potion}                 | 2    |
+| 0x054d    | {GFPotion}               | 2    |
+| 0x054e    | {TentItem}               | 2    |
+| 0x054f    | {MagicStoneItem}         | 2    |
+| 0x0550    | {PistolItem}             | 2    |
+| 0x0551    | {BookItem}               | 2    |
+| 0x0552    | {RockItem}               | 2    |
+| 0x0553    | {Dead}                   | 2    |
+| 0x0554    | {PoisonStatus}           | 2    |
+| 0x0555    | {Petrify}                | 2    |
+| 0x0556    | {Darkness}               | 2    |
+| 0x0557    | {Silence}                | 2    |
+| 0x0558    | {Berserk}                | 2    |
+| 0x0559    | {Zombie}                 | 2    |
+| 0x055a    | {Death}                  | 2    |
+| 0x055b    | {Death}                  | 2    |
+| 0x055c    | {Death}                  | 2    |
+| 0x055d    | {Fire}                   | 2    |
+| 0x055e    | {Ice}                    | 2    |
+| 0x055f    | {Thunder}                | 2    |
+| 0x0560    | {Earth}                  | 2    |
+| 0x0561    | {PoisonType}             | 2    |
+| 0x0562    | {Wind}                   | 2    |
+| 0x0563    | {Water}                  | 2    |
+| 0x0564    | {Holy}                   | 2    |
+| 0x0565    | {Death}                  | 2    |
+| 0x0566    | {PoisonStatus}           | 2    |
+| 0x0567    | {Petrify}                | 2    |
+| 0x0568    | {Darkness}               | 2    |
+| 0x0569    | {Silence}                | 2    |
+| 0x056a    | {Berserk}                | 2    |
+| 0x056b    | {Zombie}                 | 2    |
+| 0x056c    | {Sleep}                  | 2    |
+| 0x056d    | {Slow}                   | 2    |
+| 0x056e    | {Stop}                   | 2    |
+| 0x056f    | {Curse}                  | 2    |
+| 0x0570    | {Confuse}                | 2    |
+| 0x0571    | {Drain}                  | 2    |
+| 0x0572    | {StatusAttackYellow}     | 2    |
+| 0x0573    | {StatusDefenseYellow}    | 2    |
+| 0x0574    | {ElementalAttackYellow}  | 2    |
+| 0x0575    | {ElementalDefenseYellow} | 2    |
+| 0x0576    | {HPYellow}               | 2    |
+| 0x0577    | {StrengthYellow}         | 2    |
+| 0x0578    | {VitalityYellow}         | 2    |
+| 0x0579    | {MagicYellow}            | 2    |
+| 0x057a    | {SpiritYellow}           | 2    |
+| 0x057b    | {SpeedYellow}            | 2    |
+| 0x057c    | {EvadeYellow}            | 2    |
+| 0x057d    | {HitYellow}              | 2    |
+| 0x057e    | {LuckYellow}             | 2    |
+| 0x057f    | {Selector}               | 2    |
+| 0x0580    | {LimitBreakArrow}        | 2    |
 
 ### Colors
 
@@ -404,6 +484,8 @@ So even though you can see only few in a single page, on each page the different
 
 The hex value for a cursor location ID is 0x0b, followed by either 1 or 2 bytes depending on the complexity of the ID (there is one byte for the Yes No
 question, and 2 when multiples choices)
+If used with only 1 byte, the value is not unique (wouldn't have enough value possible), 
+it is used for example for Yes/No question in the test seed for example. For seed test, it is always id 0x20 and 0x21 for yes/no.
 
 | Hex value | Char                          | Size   |
 |-----------|-------------------------------|--------|
@@ -412,10 +494,43 @@ question, and 2 when multiples choices)
 ### Generic var
 
 The hex value for a generic var is 0x0a. It can be of size 2 or 3, we didn't reference all values yet.
+Those value are specific to an environment, so the meaning change depending of when they are used. 
 
 | Hex value | Char         | Size   |
 |-----------|--------------|--------|
 | 0x0a      | {0x0a..(..)} | 2 or 3 |
 
+List of known value:
 
+| Hex value | Char/Signification                  | Size |
+|-----------|-------------------------------------|------|
+| 0x0a20    | {CurrentSeedTestLevel-1/APReceived} | 2    |
+| 0x0a22    | {NextSeedTestLevel-1}               | 2    |
+| 0x0a23    | {CardReceived}                      | 2    |
+| 0x0a26    | {SeedRank}                          | 2    |
+
+### Special characters
+Some are mentionned earlier, 
+here they are mentionned together as the start of image characters instead of normal characters
+| Hex value | Char/Signification | Size |
+|-----------|--------------------|------|
+| 0xc0      | {<<}               | 1    |
+| 0xc1      | {>>}               | 1    |
+| 0xc2      | {+-}               | 1    |
+| 0xc3      | {MusicNote}        | 1    |
+| 0xc4      | {0xc4:None}        | 1    |
+| 0xc5      | {TopArrow}         | 1    |
+| 0xc6      | {VI}               | 1    |
+| 0xc7      | {II}               | 1    |
+| 0xc8      | {!Inversed}        | 1    |
+| 0xc9      | {TM}               | 1    |
+| 0xca      | {<}                | 1    |
+| 0xcb      | {>}                | 1    |
+| 0xcc      | {(GA)MEFOLDER}     | 1    |
+| 0xcd      | {GA(ME)FOLDER}     | 1    |
+| 0xce      | {GAME(FOL)DER}     | 1    |
+| 0xcf      | {GAMEFOL(DE)R}     | 1    |
+| 0xd0      | {GAMEFOLD(ER)}     | 1    |
+| 0xd1      | {(SLO)T}           | 1    |
+| 0xd2      | {SL(OT)}           | 1    |
 
